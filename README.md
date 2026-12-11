@@ -1,4 +1,25 @@
-# adlc
+<p align="center">
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getunblocked.com/public/unblocked-logo-wordmark-on-dark.svg">
+      <img src="https://getunblocked.com/public/unblocked-logo-wordmark.svg" alt="Unblocked" height="48">
+    </picture>
+    <h3 align="center">adlc</h3>
+  </a>
+</p>
+
+<p align="center">
+  Measure how fast one repository ships and compare it with industry benchmarks.
+</p>
+
+<p align="center">
+  <a href="https://docs.getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle"><strong>Docs</strong></a> ·
+  <a href="https://docs.getunblocked.com/api-reference?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle"><strong>API</strong></a> ·
+  <a href="https://docs.getunblocked.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle"><strong>Changelog</strong></a> ·
+  <a href="https://getunblocked.com/?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle"><strong>Unblocked</strong></a>
+</p>
+
+---
 
 Measure how fast one repository ships, on your own machine, and compare the numbers with industry benchmarks.
 
@@ -124,7 +145,7 @@ Add `--output-dir DIR` to also write the report as Markdown and JSON, or `--form
 ## Related
 
 - [engineering-social-graph](https://github.com/unblocked/engineering-social-graph): who reviews whom and where the experts are, from the same PR history
-- [The Context Maturity Field Guide](https://getunblocked.com/context-maturity)
+- [The Context Maturity Field Guide](https://getunblocked.com/context-maturity?utm_source=github&utm_medium=readme&utm_campaign=ai_development_lifecycle)
 
 ## License
 
